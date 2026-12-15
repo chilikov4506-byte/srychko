@@ -114,7 +114,7 @@ h2{font-family:var(--ff-d);font-weight:400;font-size:clamp(34px,8.4vw,60px);line
 .btn2{display:inline-flex;align-items:center;gap:8px;min-height:48px;padding:0 20px;border-radius:24px;border:1.5px solid var(--ink);font-weight:600;font-size:15px;margin-top:20px;position:relative;overflow:hidden;text-decoration:none}
 
 /* gallery */
-.gal{display:flex;gap:14px;overflow-x:auto;scroll-snap-type:x mandatory;padding:28px 22px 8px;margin:0 auto;max-width:1120px;scrollbar-width:none}
+.gal{display:flex;gap:14px;scroll-padding-left:22px;overflow-x:auto;scroll-snap-type:x mandatory;padding:28px 22px 8px;margin:0 auto;max-width:1120px;scrollbar-width:none}
 .gal::-webkit-scrollbar{display:none}
 .it{flex:none;width:min(78vw,340px);scroll-snap-align:start;text-align:left;position:relative}
 .it .im{aspect-ratio:4/5;border-radius:6px;overflow:hidden;background:var(--wood)}
@@ -237,7 +237,7 @@ dialog[open]{animation:up .38s cubic-bezier(.2,.7,.2,1)}
 @media (min-width:900px){
  .hcopy{left:max(40px,calc(50% - 540px));max-width:640px;bottom:140px}
  .top{padding:28px max(40px,calc(50% - 540px)) 0}
- .gal{padding-left:max(22px,calc(50% - 538px))}
+ .gal{padding-left:max(22px,calc(50% - 538px));scroll-padding-left:max(22px,calc(50% - 538px))}
  .it{width:360px}
  .decor .over .wrap:not(.duo){display:grid;grid-template-columns:1fr 1fr;gap:40px;align-items:end}
  .duo{grid-template-columns:repeat(4,1fr)}
