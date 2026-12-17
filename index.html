@@ -7,11 +7,20 @@
 <meta name="description" content="Ръчно изработени подаръци с име, картички, коледна украса и украса за празници в Сливен. Поръчка с куриер и наложен платеж.">
 <meta property="og:title" content="Сръчко – работилница за щастие">
 <meta property="og:description" content="Подарък с име, украса за празника – напишете ни какво искате и ще го направим на ръка.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://chilikov4506-byte.github.io/srychko/">
+<meta property="og:locale" content="bg_BG">
+<meta property="og:site_name" content="Сръчко – работилница за щастие">
+<meta property="og:image" content="https://chilikov4506-byte.github.io/srychko/og.jpg">
+<meta property="og:image:width" content="1200"><meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Сръчко – подаръци с име и украса за празници, ръчна изработка, Сливен">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:image" content="https://chilikov4506-byte.github.io/srychko/og.jpg">
 <meta name="theme-color" content="#2A1F24"><link rel="icon" id="fav">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <!--FONTS--><link href="https://fonts.googleapis.com/css2?family=Alice&family=Nunito:wght@400;600;700&family=Marck+Script&display=swap&subset=cyrillic" rel="stylesheet"><!--/FONTS-->
 <style>
-:root{--pink:#E8378A;--pink-d:#C7206F;--blush:#F6D3DD;--cream:#F7F2EC;--paper:#FFFDF9;--ink:#2A1F24;--ink2:#6B5A61;--wine:#2E2026;--wood:#D8CDB0;--line:#E5DAD3;--ok:#2F7A4B;--warn:#A0620E;
+:root{--pink:#C93F86;--pink-d:#A64A86;--rose:#E4509A;--blush:#F8DDEA;--cream:#F7F2EC;--paper:#FFFDF9;--ink:#2A1F24;--ink2:#6B5A61;--wine:#2E2026;--wood:#D8CDB0;--line:#E5DAD3;--ok:#2F7A4B;--warn:#A0620E;
 --s1:8px;--s2:12px;--s3:16px;--s4:24px;--s5:40px;--s6:64px;--s7:96px;
 --ff-d:"Alice",Georgia,serif;--ff-t:"Nunito",system-ui,sans-serif;--ff-s:"Marck Script",cursive;
 --safe:env(safe-area-inset-bottom,0px)}
@@ -41,37 +50,53 @@ a{color:inherit}
 @keyframes fade{to{opacity:1}}
 
 /* ---------- header ---------- */
-.top{position:absolute;top:0;left:0;right:0;z-index:5;display:flex;justify-content:space-between;align-items:center;padding:calc(env(safe-area-inset-top,0px) + 18px) 22px 0;color:#fff}
-.logo{font-family:var(--ff-s);font-size:36px;line-height:1;text-decoration:none}
-.top .lab{opacity:.85}
+.top{display:flex;justify-content:space-between;align-items:center;gap:16px;max-width:1180px;margin:0 auto;padding:calc(env(safe-area-inset-top,0px) + 14px) 22px 6px}
+.brand{display:flex;align-items:center;gap:12px;text-decoration:none;color:var(--ink)}
+.brand img{width:60px;height:60px;border-radius:50%;box-shadow:0 2px 10px rgba(166,74,134,.18);background:#fff}
+.brand b{display:block;font-family:var(--ff-s);font-weight:400;font-size:34px;line-height:1;color:var(--pink-d)}
+.brand i{display:block;font-style:normal;font-size:12px;letter-spacing:.08em;color:var(--ink2);margin-top:2px}
+.nav{display:none;gap:26px;font-size:15px;font-weight:600}
+.nav a{text-decoration:none;color:var(--ink);padding:8px 0;border-bottom:2px solid transparent}
+.nav a:hover{border-color:var(--rose)}
 
 /* ---------- hero ---------- */
-.hero{position:relative;height:100svh;min-height:600px;overflow:hidden;background:var(--wine);color:#fff}
-.hero .ph{position:absolute;inset:0;background-size:cover;background-position:center}
-.hero .ph.new{clip-path:circle(0 at var(--x,50%) var(--y,80%))}
-.hero .ph.new.go{transition:clip-path .7s cubic-bezier(.6,0,.2,1);clip-path:circle(150% at var(--x,50%) var(--y,80%))}
-.hero .shade{position:absolute;inset:0;background:linear-gradient(180deg,rgba(30,15,22,.55) 0%,rgba(30,15,22,0) 20%,rgba(30,15,22,0) 34%,rgba(30,15,22,.78) 62%,rgba(30,15,22,.96) 100%)}
-.hcopy{position:absolute;left:22px;right:22px;bottom:calc(118px + var(--safe));transition:transform .45s cubic-bezier(.4,0,.2,1)}
-body.tray .hcopy{transform:translateY(calc(-1 * var(--tray-h,0px)))}
-body.tray .hl{font-size:clamp(36px,10vw,60px)}
-body.tray .hsub{display:none}
-.hcopy .lab{color:var(--blush)}
-.hl{font-family:var(--ff-d);font-weight:400;font-size:clamp(46px,13vw,84px);line-height:.95;margin:8px 0 10px;text-wrap:balance;letter-spacing:-.01em}
-.hl .n{color:var(--blush)}
+.hero{padding:8px 0 var(--s6)}
+.hgrid{display:flex;flex-direction:column;gap:18px}
+.craftline{display:flex;align-items:baseline;justify-content:space-between;gap:12px;flex-wrap:wrap}
+.craft{font-family:var(--ff-s);font-size:clamp(34px,9.5vw,52px);line-height:1;color:var(--rose)}
+.loc{display:inline-flex;align-items:center;gap:4px;font-size:13px;color:var(--ink2)}
+.pin{width:14px;height:14px;color:var(--rose);flex:none}
+.hero h1{font-family:var(--ff-d);font-weight:400;font-size:clamp(30px,7.6vw,56px);line-height:1.1;margin:10px 0 10px;text-wrap:balance}
+.hlead{color:var(--ink2);max-width:520px}
+.hbtns{display:none;gap:10px;margin-top:22px;flex-wrap:wrap}
+.hbtns .cta{flex:none}.hbtns .btn2{margin-top:0}
+.stage{position:relative;order:-1;width:100%;max-width:420px;margin:0 auto;aspect-ratio:4/5;border-radius:18px;overflow:hidden;background:var(--wood);box-shadow:0 18px 40px rgba(46,32,38,.18);touch-action:pan-y}
+.slides img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;opacity:0;transition:opacity .9s ease}
+.slides img.on{opacity:1}
+.stage::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(30,15,22,0) 48%,rgba(30,15,22,.82) 100%);pointer-events:none}
+.scap{position:absolute;z-index:2;left:12px;top:12px;background:rgba(255,253,249,.92);color:var(--ink);font-size:12px;font-weight:600;padding:6px 10px;border-radius:999px}
+.dots{position:absolute;z-index:2;right:12px;top:14px;display:flex;gap:6px}
+.dots button{width:8px;height:8px;border-radius:50%;background:rgba(255,255,255,.55);padding:0;position:relative}
+.dots button::before{content:"";position:absolute;inset:-12px}
+.dots button[aria-pressed=true]{background:#fff;width:20px;border-radius:4px}
+.sover{position:absolute;z-index:2;left:18px;right:18px;bottom:16px;color:#fff}
+.sover .lab{color:var(--blush)}
+.hl{font-family:var(--ff-d);font-weight:400;font-size:clamp(40px,11vw,64px);line-height:1;margin:4px 0 6px;text-wrap:balance}
+.hl .n{color:#fff}
+.hsub{font-size:14px;opacity:.95;max-width:340px}
 .w{display:inline-block;overflow:hidden;vertical-align:bottom;padding-bottom:.06em}
 .w>span{display:inline-block}
 .rise .w>span{animation:rise .55s cubic-bezier(.2,.7,.2,1) both;animation-delay:calc(var(--i)*70ms)}
 @keyframes rise{from{transform:translate3d(0,110%,0)}to{transform:none}}
-.hsub{font-size:15px;opacity:.92;max-width:330px;min-height:2.9em}
 .again{display:none;align-items:center;gap:10px;margin-top:12px;font-size:13px}
 .again.on{display:flex}
-.again button{background:rgba(255,255,255,.14);border:1px solid rgba(255,255,255,.35);border-radius:999px;padding:8px 14px;color:#fff}
-.again .no{background:none;border:0;text-decoration:underline;opacity:.7;padding:8px 4px}
-.chips{display:flex;gap:8px;overflow-x:auto;scroll-snap-type:x mandatory;margin:18px -22px 0;padding:0 22px 4px;scrollbar-width:none;-webkit-mask:linear-gradient(90deg,#000 85%,transparent)}
+.again button{background:var(--blush);border:0;border-radius:999px;padding:8px 14px;color:var(--pink-d);font-weight:600}
+.again .no{background:none;text-decoration:underline;color:var(--ink2);font-weight:400;padding:8px 4px}
+.chips{display:flex;gap:8px;overflow-x:auto;scroll-snap-type:x mandatory;margin:18px -22px 0;padding:0 22px 4px;scrollbar-width:none}
 .chips::-webkit-scrollbar{display:none}
-.chip{flex:none;scroll-snap-align:start;min-height:44px;padding:10px 16px;border-radius:999px;border:1px solid rgba(255,255,255,.45);color:#fff;font-size:14px;position:relative;overflow:hidden;transition:background .25s,color .25s,border-color .25s}
-.chip[aria-pressed=true]{background:#fff;color:var(--ink);border-color:#fff}
-.chip small{opacity:.7;margin-left:6px}
+.chip{flex:none;scroll-snap-align:start;min-height:44px;padding:10px 16px;border-radius:999px;border:1px solid var(--line);background:var(--paper);color:var(--ink);font-size:14px;position:relative;overflow:hidden;transition:background .25s,color .25s,border-color .25s}
+.chip[aria-pressed=true]{background:var(--pink);color:#fff;border-color:var(--pink)}
+.chip small{opacity:.75;margin-left:6px}
 
 /* ---------- dock ---------- */
 .dock{position:fixed;z-index:30;left:12px;right:12px;bottom:calc(12px + var(--safe));background:var(--paper);border-radius:28px;box-shadow:0 10px 40px rgba(30,15,22,.28);padding:10px;max-width:520px;margin:0 auto;transition:transform .35s cubic-bezier(.4,0,.2,1)}
@@ -109,39 +134,23 @@ h2{font-family:var(--ff-d);font-weight:400;font-size:clamp(34px,8.4vw,60px);line
 .lead{color:var(--ink2);max-width:520px}
 .btn2{display:inline-flex;align-items:center;gap:8px;min-height:48px;padding:0 20px;border-radius:24px;border:1.5px solid var(--ink);font-weight:600;font-size:15px;margin-top:20px;position:relative;overflow:hidden;text-decoration:none}
 
-/* gallery */
-.gal{display:flex;gap:14px;overflow-x:auto;scroll-snap-type:x mandatory;padding:28px 22px 8px;margin:0 auto;max-width:1120px;scrollbar-width:none}
-.gal::-webkit-scrollbar{display:none}
-.it{flex:none;width:min(78vw,340px);scroll-snap-align:start;text-align:left;position:relative}
-.it .im{aspect-ratio:4/5;border-radius:6px;overflow:hidden;background:var(--wood)}
-.it img{width:100%;height:100%;object-fit:cover;transition:transform .6s cubic-bezier(.2,.7,.2,1)}
-.it:hover img{transform:scale(1.04)}
-.it .cap{display:flex;justify-content:space-between;align-items:baseline;gap:12px;padding:12px 2px 0;border-top:1px solid var(--line);margin-top:12px}
-.it b{font-family:var(--ff-d);font-weight:400;font-size:22px;line-height:1.1}
-.it span{font-size:13px;color:var(--pink-d);font-weight:600;white-space:nowrap}
-.prog{max-width:1120px;margin:14px auto 0;padding:0 22px}
-.prog i{display:block;height:2px;background:var(--line);position:relative;overflow:hidden}
-.prog i::after{content:"";position:absolute;left:0;top:0;bottom:0;width:var(--p,20%);background:var(--ink);transition:width .15s linear}
-.filt{display:flex;gap:6px;overflow-x:auto;scrollbar-width:none;margin-top:18px}
-.filt::-webkit-scrollbar{display:none}
-
-/* decor */
-.decor{background:var(--wine);color:#fff;padding-bottom:var(--s6)}
-.decor .big{position:relative;height:72svh;min-height:420px;overflow:hidden}
-.decor .big img{width:100%;height:100%;object-fit:cover}
-.decor .big::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(46,32,38,0) 45%,var(--wine) 100%)}
-.decor .over{position:relative;margin-top:-130px;z-index:2}
-.decor .lab{color:var(--blush)}
-.decor .lead{color:#e9dde1}
-.duo{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin-top:var(--s5)}
-.duo figure{position:relative;overflow:hidden;border-radius:6px}
-.duo img{width:100%;height:100%;object-fit:cover;aspect-ratio:3/4}
-.duo figcaption{position:absolute;left:12px;bottom:10px;font-size:13px;text-shadow:0 1px 8px rgba(0,0,0,.6)}
-.decor .btn2{border-color:#fff;color:#fff}
-.chk{display:flex;flex-wrap:wrap;gap:8px 18px;margin-top:22px;font-size:14px;color:#e9dde1}
+/* categories */
+.cat{padding:var(--s7) 0 var(--s5)}
+.cat.alt{background:var(--paper)}
+.intro{display:grid;gap:24px;align-items:center}
+.iph{max-width:440px;width:100%;margin:0 auto;border-radius:14px;overflow:hidden;box-shadow:0 14px 34px rgba(46,32,38,.14)}
+.iph img{width:100%;height:auto}
+.cta.inl{display:inline-flex;flex:none;margin-top:20px;padding:0 24px}
+.mason{columns:2 160px;column-gap:12px;margin-top:var(--s5)}
+.tile{break-inside:avoid;margin:0 0 12px;position:relative;display:block;width:100%;border-radius:10px;overflow:hidden;background:var(--wood);text-align:left}
+.tile img{width:100%;height:auto;transition:transform .6s cubic-bezier(.2,.7,.2,1)}
+.tile:hover img{transform:scale(1.03)}
+.tile .tc{position:absolute;left:0;right:0;bottom:0;padding:28px 10px 9px;background:linear-gradient(180deg,rgba(30,15,22,0),rgba(30,15,22,.75));color:#fff;font-size:13px;line-height:1.3}
+.tile .tc b{display:block;font-weight:600}
+.tile .tc span{color:var(--blush);font-size:12px;font-weight:600}
 
 /* calendar */
-.cal{margin-top:28px;border-top:1px solid var(--ink)}
+.cal{margin-top:var(--s5);border-top:1px solid var(--ink);display:grid;column-gap:40px}
 .cr{display:grid;grid-template-columns:1fr auto;gap:4px 16px;padding:16px 0;border-bottom:1px solid var(--line);align-items:baseline}
 .cr .nm{font-family:var(--ff-d);font-size:26px;font-weight:400;line-height:1.1}
 .cr .d{font-size:13px;color:var(--ink2)}
@@ -149,7 +158,7 @@ h2{font-family:var(--ff-d);font-weight:400;font-size:clamp(34px,8.4vw,60px);line
 .cr .days small{display:block;font-family:var(--ff-t);font-size:11px;letter-spacing:.14em;text-transform:uppercase;color:var(--ink2)}
 .cr.next .days{color:var(--pink)}
 .cr .note{grid-column:1/3;font-size:13px;color:var(--pink-d);font-weight:600}
-.mine{margin-top:var(--s5);background:var(--paper);border-radius:6px;padding:22px;border:1px solid var(--line)}
+.mine{margin-top:24px;background:var(--paper);border-radius:6px;padding:22px;border:1px solid var(--line)}
 .mine .f{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin-top:10px}
 .fld label{display:block;font-size:12px;color:var(--ink2);margin-bottom:2px}
 .fld input,.fld textarea{width:100%;border:0;border-bottom:1.5px solid var(--ink);background:none;padding:8px 0;font-size:16px;border-radius:0}
@@ -219,16 +228,25 @@ dialog[open]{animation:up .38s cubic-bezier(.2,.7,.2,1)}
 [data-reveal][data-visible]{opacity:1;transform:none;transition:opacity .6s ease,transform .6s cubic-bezier(.2,.7,.2,1);transition-delay:calc(var(--i,0)*70ms)}
 
 @media (min-width:900px){
- .hcopy{left:max(40px,calc(50% - 540px));max-width:640px;bottom:140px}
- .top{padding:28px max(40px,calc(50% - 540px)) 0}
- .gal{padding-left:max(22px,calc(50% - 538px))}
- .it{width:360px}
- .decor .over .wrap{display:grid;grid-template-columns:1fr 1fr;gap:40px;align-items:end}
- .duo{grid-template-columns:repeat(4,1fr)}
+ .nav{display:flex}
+ .hero{padding:24px 0 var(--s7)}
+ .hgrid{display:grid;grid-template-columns:1.05fr .95fr;gap:56px;align-items:center}
+ .stage{order:0;max-width:440px;margin:0 0 0 auto}
+ .hbtns{display:flex}
+ .chips{flex-wrap:wrap;overflow:visible;margin:22px 0 0;padding:0}
+ .intro{grid-template-columns:1fr 1fr;gap:64px}
+ .intro.rev .iph{order:2}
+ .iph{margin:0}
+ .intro.rev .iph{margin-left:auto}
+ .mason{columns:4 200px;column-gap:16px}.tile{margin-bottom:16px}#gEvent{columns:3 240px}
+ .craftline{justify-content:flex-start;gap:20px}
+ .cal{grid-template-columns:1fr 1fr}
  .split{display:grid;grid-template-columns:1fr 1fr;gap:64px;align-items:start}
  dialog{margin:auto;border-radius:22px}
  .dock{left:50%;right:auto;width:520px;transform:translateX(-50%)}
 }
+@media (min-width:600px) and (max-width:899px){.mason{columns:3 160px}}
+@media (max-width:899px){.htext{display:contents}.craftline{order:-2}.stage{order:-1}.hero h1{margin-top:0}}
 @media (prefers-reduced-motion:reduce){
  *,*::before,*::after{animation-duration:.01ms!important;animation-delay:0s!important;transition-duration:.01ms!important}
  [data-reveal]{opacity:1;transform:none}
@@ -241,67 +259,83 @@ dialog[open]{animation:up .38s cubic-bezier(.2,.7,.2,1)}
 <svg viewBox="0 0 220 220"><circle class="rib" pathLength="1" cx="110" cy="110" r="106"/></svg>
 <div class="tag lab">работилница за щастие</div></div></div>
 
-<header class="top"><a class="logo" href="#top" aria-label="Сръчко – начало">Сръчко</a><span class="lab">Сливен · ръчна изработка</span></header>
+<header class="top">
+ <a class="brand" href="#top" aria-label="Сръчко – работилница за щастие, начало"><img data-img="logo" alt="" width="60" height="60"><span><b>Сръчко</b><i>работилница за щастие</i></span></a>
+ <nav class="nav" aria-label="Основно меню"><a href="#podaraci">Подаръци с име</a><a href="#ukrasa">Украса</a><a href="#kalendar">Календар</a><a href="#kontakt">Контакти</a></nav>
+</header>
 
 <main id="top">
-<section class="hero" id="hero" aria-label="Сръчко – работилница за щастие">
- <div class="ph" id="ph0" role="img" aria-label="Светеща пеперуда от украса на Сръчко" data-bg="butterfly"></div>
- <div class="shade"></div>
- <div class="hcopy">
-  <p class="lab" id="hLab">До Коледа</p>
-  <h1 class="hl" id="hTitle">10 дни</h1>
-  <p class="hsub" id="hSub">Подаръци с име, картички и украса за празника – правим ги на ръка в Сливен.</p>
-  <div class="again" id="again"><button type="button" id="againGo"></button><button type="button" class="no" id="againNo">не съм аз</button></div>
-  <div class="chips" id="occ" role="group" aria-label="Повод"></div>
- </div>
-</section>
-
-<section class="sec" id="raboti" aria-labelledby="t-raboti">
- <div class="wrap split">
-  <div><p class="lab kick" data-reveal>Направено на ръка</p>
-  <h2 id="t-raboti" data-reveal style="--i:1">Харесайте и ние ще я направим с вашето име</h2></div>
-  <div><p class="lead" data-reveal style="--i:2">Всяко изделие е по поръчка. Докоснете снимка и напишете какво да е различно – име, цветове, брой.</p>
-  <div class="filt" id="filt" role="group" aria-label="Филтър по повод"></div></div>
- </div>
- <div class="gal" id="gal" tabindex="0" aria-label="Работи на Сръчко, плъзнете настрани"></div>
- <div class="prog" aria-hidden="true"><i id="prog"></i></div>
-</section>
-
-<section class="decor" id="ukrasa" aria-labelledby="t-ukrasa">
- <div class="big"><img data-img="school" alt="Арка от балони за 60 години на гимназия „Мария Кюри“ в Сливен" loading="lazy"></div>
- <div class="over"><div class="wrap">
-  <div><p class="lab" data-reveal>Украса за празници</p>
-  <h2 id="t-ukrasa" data-reveal style="--i:1">Вие празнувате, залата е наша грижа</h2></div>
-  <div><p class="lead" data-reveal style="--i:2">Арки от балони, светещи надписи, наредени маси и тематични партита – за юбилеи, кръщенета, абитуриенти, училища и фирми.</p>
-  <button type="button" class="btn2" data-open="event" data-reveal style="--i:3">Опишете празника →</button></div>
- </div>
- <div class="wrap duo">
-  <figure data-reveal><img data-img="jub70" alt="Украса за 70-годишен юбилей – арка от балони в мента и злато със светещ надпис" loading="lazy"><figcaption>Юбилей 70</figcaption></figure>
-  <figure data-reveal style="--i:1"><img data-img="jubilee" alt="Украса за 50-годишен юбилей в синьо и злато" loading="lazy"><figcaption>Юбилей 50</figcaption></figure>
-  <figure data-reveal style="--i:2"><img data-img="restaurant" alt="Наредена маса за празник в ресторант" loading="lazy"><figcaption>Маса за празник</figcaption></figure>
-  <figure data-reveal style="--i:3"><img data-img="pirates" alt="Пиратско парти – костюми и знаме" loading="lazy" style="object-position:40% center"><figcaption>Пиратско парти</figcaption></figure>
- </div></div>
-</section>
-
-<section class="sec" id="kalendar" aria-labelledby="t-cal">
- <div class="wrap split">
-  <div><p class="lab kick" data-reveal>Календарът на Сръчко</p>
-  <h2 id="t-cal" data-reveal style="--i:1">Поръчайте навреме за следващия празник</h2>
-  <p class="lead" data-reveal style="--i:2">Сроковете са с доставка с куриер. За Сливен понякога успяваме и по-бързо – обадете се.</p></div>
-  <div><div class="cal" id="cal"></div>
-  <div class="mine" data-reveal>
-   <p class="lab" style="color:var(--ink2)">Вашият повод</p>
-   <div class="f">
-    <div class="fld"><label for="myWhat">Какво празнувате</label><input id="myWhat" placeholder="Юбилей на мама"></div>
-    <div class="fld"><label for="myDate">Кога</label><input id="myDate" type="date"></div>
+<section class="hero" id="hero" aria-labelledby="hH1">
+ <div class="wrap hgrid">
+  <div class="htext">
+   <p class="craftline"><span class="craft">Ръчна изработка</span><span class="loc"><svg class="pin" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 22s7-6.2 7-12a7 7 0 1 0-14 0c0 5.8 7 12 7 12z" fill="currentColor"/><circle cx="12" cy="10" r="2.6" fill="#fff"/></svg>Сливен</span></p>
+   <h1 id="hH1">Подаръци с име и украса за празници</h1>
+   <p class="hlead">Картички, кутии и касетки с вашето име, арки от балони и наредени маси – направени с любов, по ваша поръчка.</p>
+   <div class="again" id="again"><button type="button" id="againGo"></button><button type="button" class="no" id="againNo">не съм аз</button></div>
+   <div class="chips" id="occ" role="group" aria-label="За какъв повод търсите?"></div>
+   <div class="hbtns"><button type="button" class="cta" data-open="gift">Поръчай подарък с име</button><button type="button" class="btn2" data-open="event">Украса за празник</button></div>
+  </div>
+  <div class="stage" id="stage" aria-roledescription="въртележка" aria-label="Работи на Сръчко">
+   <div class="slides" id="slides"></div>
+   <span class="scap" id="scap"></span>
+   <div class="dots" id="dots" role="group" aria-label="Избор на снимка"></div>
+   <div class="sover">
+    <p class="lab" id="hLab">До Коледа</p>
+    <p class="hl" id="hTitle">10 дни</p>
+    <p class="hsub" id="hSub"></p>
    </div>
-   <div class="res" id="myRes" aria-live="polite"></div>
-   <div class="links hide" id="myBtns"><button type="button" class="btn2" id="myOrder" style="margin-top:0">Поръчай сега</button><button type="button" class="btn2" id="myIcs" style="margin-top:0;border-color:var(--line)">Напомни ми</button></div>
-  </div></div>
+  </div>
  </div>
 </section>
 
-<section class="sec" id="kak" aria-labelledby="t-how" style="padding-top:0">
+<section class="cat" id="podaraci" aria-labelledby="t-pod">
+ <div class="wrap intro">
+  <figure class="iph" data-reveal><img data-img="nikolai" alt="Картичка „Честит рожден ден, Николай!“ – ръчна изработка" loading="lazy"></figure>
+  <div class="itx">
+   <p class="lab kick" data-reveal>Картички · кутии · касетки</p>
+   <h2 id="t-pod" data-reveal style="--i:1">Харесайте и ние ще я направим с вашето име</h2>
+   <p class="lead" data-reveal style="--i:2">Всяко изделие е по поръчка. Докоснете снимка, напишете името и какво да е различно – цветове, текст, брой.</p>
+   <button type="button" class="cta inl" data-open="gift" data-reveal style="--i:3">Поръчай подарък с име</button>
+  </div>
+ </div>
+ <div class="wrap"><div class="mason" id="gGift"></div></div>
+</section>
+
+<section class="cat alt" id="ukrasa" aria-labelledby="t-ukrasa">
+ <div class="wrap intro rev">
+  <figure class="iph" data-reveal><img data-img="jub70" alt="Украса за 70-годишен юбилей – арка от балони в мента и злато със светещ надпис" loading="lazy"></figure>
+  <div class="itx">
+   <p class="lab kick" data-reveal>Юбилеи · кръщенета · абитуриенти · фирми</p>
+   <h2 id="t-ukrasa" data-reveal style="--i:1">Вие празнувате, залата е наша грижа</h2>
+   <p class="lead" data-reveal style="--i:2">Арки от балони, светещи надписи, наредени маси и тематични партита – в цветовете, които изберете.</p>
+   <button type="button" class="cta inl" data-open="event" data-reveal style="--i:3">Опишете празника</button>
+  </div>
+ </div>
+ <div class="wrap"><div class="mason" id="gEvent"></div></div>
+</section>
+
+<section class="cat" id="kalendar" aria-labelledby="t-cal">
+ <div class="wrap intro">
+  <figure class="iph" data-reveal><img data-img="angel" alt="Коледно ангелче с послание – ръчна изработка" loading="lazy"></figure>
+  <div class="itx">
+   <p class="lab kick" data-reveal>Календарът на Сръчко</p>
+   <h2 id="t-cal" data-reveal style="--i:1">Поръчайте навреме за следващия празник</h2>
+   <p class="lead" data-reveal style="--i:2">Сроковете са с доставка с куриер. За Сливен понякога успяваме и по-бързо – обадете се.</p>
+   <div class="mine" data-reveal style="--i:3">
+    <p class="lab" style="color:var(--ink2)">Вашият повод</p>
+    <div class="f">
+     <div class="fld"><label for="myWhat">Какво празнувате</label><input id="myWhat" placeholder="Юбилей на мама"></div>
+     <div class="fld"><label for="myDate">Кога</label><input id="myDate" type="date"></div>
+    </div>
+    <div class="res" id="myRes" aria-live="polite"></div>
+    <div class="links hide" id="myBtns"><button type="button" class="btn2" id="myOrder" style="margin-top:0">Поръчай сега</button><button type="button" class="btn2" id="myIcs" style="margin-top:0;border-color:var(--line)">Напомни ми</button></div>
+   </div>
+  </div>
+ </div>
+ <div class="wrap"><div class="cal" id="cal"></div></div>
+</section>
+
+<section class="sec" id="kak" aria-labelledby="t-how">
  <div class="wrap split">
   <div><p class="lab kick" data-reveal>Как работим</p><h2 id="t-how" data-reveal style="--i:1">Разкажете ни повода, останалото е наша грижа</h2></div>
   <dl class="how">
@@ -315,7 +349,7 @@ dialog[open]{animation:up .38s cubic-bezier(.2,.7,.2,1)}
 
 <section class="contact" id="kontakt" aria-labelledby="t-kontakt">
  <div class="wrap">
-  <img data-img="logo" alt="" width="96" height="96" style="width:96px;height:96px;border-radius:50%;margin-bottom:14px"><p class="lab kick">Сръчко · Сливен</p>
+  <img data-img="logo" alt="" width="96" height="96" style="width:96px;height:96px;border-radius:50%;margin-bottom:14px"><p class="lab kick">Сръчко – работилница за щастие · Сливен</p>
   <h2 id="t-kontakt" class="sr">Контакти</h2>
   <a class="phone" href="tel:+359886072919">088 607 2919</a>
   <div class="links">
@@ -327,7 +361,7 @@ dialog[open]{animation:up .38s cubic-bezier(.2,.7,.2,1)}
 </section>
 </main>
 <footer>
- <p>© <span id="yr"></span> Сръчко – работилница за щастие · Сливен</p>
+ <img data-img="logo" alt="" width="64" height="64" style="width:64px;height:64px;border-radius:50%;margin:0 auto 10px"><p>© <span id="yr"></span> Сръчко – работилница за щастие · Сливен</p>
 <p style="text-align:center;font-size:12px;opacity:.7;margin:12px 0 0;">Изработка на сайт: <a href="https://chilikovweb.com/" target="_blank" rel="noopener" style="color:inherit;text-decoration:underline;">ChilikovWeb</a></p>
 </footer>
 
@@ -428,12 +462,12 @@ const nextH=HOL[0];
 /* ---- occasions ---- */
 const OCC=[
  {k:'xmas',n:'Коледа',img:'reindeer',greet:'Весела Коледа',lab:()=>'До Коледа',hl:()=>countHL('xmas'),sub:()=>xmasSub()},
- {k:'bday',n:'Рожден ден',img:'nikolai',greet:'Честит рожден ден',lab:()=>'Рожден ден',hl:()=>'Картичка с името на рожденика',sub:()=>'Картичка, дървена кутия или касетка – с името, което напишете.'},
- {k:'name',n:'Имен ден',img:'woman',greet:'Честит имен ден',lab:()=>'Имен ден',hl:()=>'За всяко име по нещо красиво',sub:()=>ivanSub()},
+ {k:'bday',n:'Рожден ден',img:'nikolai',greet:'Честит рожден ден',lab:()=>'Рожден ден',hl:()=>'С името на рожденика',sub:()=>'Картичка, дървена кутия или касетка – с името, което напишете.'},
+ {k:'name',n:'Имен ден',img:'crate',greet:'Честит имен ден',lab:()=>'Имен ден',hl:()=>'Касетка с името',sub:()=>ivanSub()},
  {k:'jub',n:'Юбилей',img:'jub70',greet:'Честит юбилей',lab:()=>'Юбилей',hl:()=>'Годините, изписани със светлина',sub:()=>'Украса за залата, картичка или касетка с име – за юбилея всичко е при нас.'},
- {k:'bapt',n:'Кръщене',img:'flowers',greet:'Честито кръщене',lab:()=>'Кръщене',hl:()=>'За най-малкия празник',sub:()=>'Подаръци за гостите и украса за масата – в цветовете, които изберете.'},
- {k:'wed',n:'Сватба',img:'wedding',greet:'Честита сватба',lab:()=>'Сватба',hl:()=>'Кутия за младоженците',sub:()=>'С имената и датата им – за парите или за спомен.'},
- {k:'event',n:'Украса за празник',img:'restaurant',greet:'',lab:()=>'Украса за празници',hl:()=>'Вие празнувате, залата е наша',sub:()=>'Арки от балони, маси, светеща украса. Кажете датата и броя гости.'}
+ {k:'bapt',n:'Кръщене',img:'butterfly',nohero:1,greet:'Честито кръщене',lab:()=>'Кръщене',hl:()=>'За най-малкия празник',sub:()=>'Подаръци за гостите и украса за масата – в цветовете, които изберете.'},
+ {k:'wed',n:'Сватба',img:'wedding',nohero:1,greet:'Честита сватба',lab:()=>'Сватба',hl:()=>'Кутия за младоженците',sub:()=>'С имената и датата им – за парите или за спомен.'},
+ {k:'event',n:'Украса за празник',img:'jubilee',greet:'',lab:()=>'Украса за празници',hl:()=>'Вие празнувате, залата е наша',sub:()=>'Арки от балони, маси, светеща украса. Кажете датата и броя гости.'}
 ];
 const OK=Object.fromEntries(OCC.map(o=>[o.k,o]));
 function countHL(){const h=HOL.find(x=>x.n==='Коледа');return h?'<span class="n">'+diff(h.dt)+'</span> дни':'Коледна украса'}
@@ -464,20 +498,26 @@ function countUp(){const s=hT.querySelector('.n');if(!s||RM)return;const t=+s.te
 
 /* ---- chips ---- */
 const occBox=$('#occ');let curOcc=null;
-OCC.forEach(o=>{const b=document.createElement('button');b.type='button';b.className='chip';b.dataset.k=o.k;b.setAttribute('aria-pressed','false');
+OCC.filter(o=>!o.nohero).forEach(o=>{const b=document.createElement('button');b.type='button';b.className='chip';b.dataset.k=o.k;b.setAttribute('aria-pressed','false');
  b.innerHTML=o.n+(o.k==='xmas'&&HOL.find(x=>x.n==='Коледа')?'<small>'+diff(HOL.find(x=>x.n==='Коледа').dt)+' дни</small>':'');
  b.addEventListener('click',e=>pickOcc(o.k,e));occBox.appendChild(b)});
-function swapPhoto(src,e){
- const hero=$('#hero'),old=hero.querySelector('.ph:not(.new)'),nw=document.createElement('div');
- nw.className='ph new';nw.style.backgroundImage='url('+src+')';nw.setAttribute('role','img');nw.setAttribute('aria-label','Работа на Сръчко');
- const r=hero.getBoundingClientRect();
- if(e&&e.clientX){nw.style.setProperty('--x',(e.clientX-r.left)+'px');nw.style.setProperty('--y',(e.clientY-r.top)+'px')}
- old.after(nw);requestAnimationFrame(()=>requestAnimationFrame(()=>nw.classList.add('go')));
- setTimeout(()=>{nw.classList.remove('new','go');old.remove()},RM?0:720)}
+/* ---- hero stage: photos in their own proportions, gentle crossfade ---- */
+const SLIDES=[['reindeer','Еленче за трапезата'],['nikolai','Картичка с име'],['jub70','Украса за юбилей'],['crate','Касетка с име'],['angel','Коледно ангелче'],['card60','Картичка за юбилей'],['jubilee','Юбилей 50'],['butterfly','Светеща украса']];
+const slidesEl=$('#slides'),dotsEl=$('#dots'),scap=$('#scap');let si=0,timer=null,pinned=false;
+SLIDES.forEach(([k,c],i)=>{const im=document.createElement('img');im.src=IMG[k];im.alt=c+' – работа на Сръчко';im.decoding='async';if(i)im.loading='lazy';slidesEl.appendChild(im);
+ const d=document.createElement('button');d.type='button';d.setAttribute('aria-label','Снимка '+(i+1)+': '+c);d.onclick=()=>{pinned=true;show(i);stop()};dotsEl.appendChild(d)});
+function show(i){si=(i+SLIDES.length)%SLIDES.length;[...slidesEl.children].forEach((im,j)=>im.classList.toggle('on',j===si));[...dotsEl.children].forEach((d,j)=>d.setAttribute('aria-pressed',j===si));scap.textContent=SLIDES[si][1]}
+function play(){if(RM||pinned)return;stop();timer=setInterval(()=>show(si+1),4500)}
+function stop(){clearInterval(timer)}
+function showKey(k){const i=SLIDES.findIndex(s=>s[0]===k);if(i>=0)show(i)}
+const stageEl=$('#stage');stageEl.addEventListener('mouseenter',stop);stageEl.addEventListener('mouseleave',play);
+let sx=null;stageEl.addEventListener('pointerdown',e=>{sx=e.clientX});stageEl.addEventListener('pointerup',e=>{if(sx!==null&&Math.abs(e.clientX-sx)>40){pinned=true;stop();show(si+(e.clientX<sx?1:-1))}sx=null});
+document.addEventListener('visibilitychange',()=>document.hidden?stop():play());
+show(0);play();
 function pickOcc(k,e){
  const o=OK[k];curOcc=k;
  $$('#occ .chip').forEach(c=>{c.setAttribute('aria-pressed',c.dataset.k===k);if(c.dataset.k===k)occBox.scrollTo({left:c.offsetLeft-22,behavior:RM?'auto':'smooth'})});
- swapPhoto(IMG[o.img],e);
+ pinned=true;stop();showKey(o.img);
  hLab.textContent=o.lab();words(hT,o.hl());hS.textContent=o.sub();countUp();
  state.mode=k==='event'?'event':'gift';
  if(k==='event'){state.eOcc=state.eOcc||'Юбилей'}else{state.occ=k}
@@ -596,24 +636,25 @@ try{const last=JSON.parse(localStorage.getItem('sr_last')||'null');
   $('#againNo').onclick=()=>{localStorage.removeItem('sr_last');a.classList.remove('on')}}}catch(e){}
 
 /* ---- gallery ---- */
-const GAL=[ // реални работи от Facebook страницата
- {img:'nikolai',t:'Картичка „Честит рожден ден, Николай!“',occ:'bday',item:'Картичка'},
- {img:'card60',t:'Картичка за юбилей 60',occ:'jub',item:'Картичка'},
- {img:'crate',t:'Касетка „Честит юбилей, Стефко!“',occ:'jub',item:'Подаръчна касетка'},
+const GIFT=[ // реални работи от Facebook страницата
  {img:'vili',t:'Кутия „Честит юбилей, Вили!“',occ:'jub',item:'Дървена кутия-плик'},
+ {img:'card60',t:'Картичка за юбилей 60',occ:'jub',item:'Картичка'},
  {img:'teddy',t:'Кутия за рожден ден',occ:'bday',item:'Дървена кутия-плик'},
+ {img:'crate',t:'Касетка „Честит юбилей, Стефко!“',occ:'jub',item:'Подаръчна касетка'},
  {img:'wedding',t:'Кутия за младоженци',occ:'wed',item:'Дървена кутия-плик'},
- {img:'woman',t:'Кутия за празник',occ:'name',item:'Дървена кутия-плик'},
- {img:'angel',t:'Коледно ангелче с послание',occ:'xmas',item:'Коледна украса'},
  {img:'reindeer',t:'Еленче за трапезата',occ:'xmas',item:'Коледна украса'},
+ {img:'woman',t:'Кутия за празник',occ:'name',item:'Дървена кутия-плик'},
  {img:'flowers',t:'Букет с бонбони',occ:'bday',item:'Букет с бонбони'}];
-const gal=$('#gal'),filt=$('#filt');let gf='all';
-function drawGal(){gal.innerHTML='';GAL.filter(g=>gf==='all'||g.occ===gf).forEach((g,i)=>{const b=document.createElement('button');b.type='button';b.className='it';b.dataset.reveal='';b.style.setProperty('--i',i);
- b.innerHTML='<div class="im"><img src="'+IMG[g.img]+'" alt="'+esc(g.t)+'" loading="lazy"></div><div class="cap"><b>'+esc(g.t)+'</b><span>Искам такава →</span></div>';
- b.onclick=()=>{state.mode='gift';state.occ=g.occ;state.item=g.item;openSheet('gift');bowRe()};gal.appendChild(b);rev.observe(b)});gal.scrollLeft=0;prog()}
-[['all','Всички'],['bday','Рожден ден'],['jub','Юбилей'],['wed','Сватба'],['xmas','Коледа']].forEach(([k,n])=>{const b=qbtn(n,k==='all');b.onclick=()=>{gf=k;[...filt.children].forEach(x=>x.setAttribute('aria-pressed',x===b));drawGal();buzz()};filt.appendChild(b)});
-function prog(){const m=gal.scrollWidth-gal.clientWidth;$('#prog').style.setProperty('--p',m>0?(15+85*gal.scrollLeft/m)+'%':'100%')}
-gal.addEventListener('scroll',prog,{passive:true});
+const EVENT=[
+ {img:'jubilee',t:'Юбилей 50 · синьо и злато',e:'Юбилей',w:['Арка от балони','Светеща украса']},
+ {img:'school',t:'60 години на гимназия',e:'Училище',w:['Арка от балони','Фотостена']},
+ {img:'restaurant',t:'Маса за празник',e:'Рожден ден',w:['Украса на маси','Цветя за масите']},
+ {img:'pirates',t:'Пиратско парти',e:'Рожден ден',w:['Фотостена']},
+ {img:'butterfly',t:'Светеща украса',e:'Сватба',w:['Светеща украса']}];
+function tiles(box,list,ev){list.forEach((g,i)=>{const b=document.createElement('button');b.type='button';b.className='tile';b.dataset.reveal='';b.style.setProperty('--i',i%4);
+ b.innerHTML='<img src="'+IMG[g.img]+'" alt="'+esc(g.t)+'" loading="lazy"><span class="tc"><b>'+esc(g.t)+'</b><span>'+(ev?'Искам такава украса →':'Искам такава →')+'</span></span>';
+ b.onclick=ev?()=>{state.eOcc=g.e;state.eWhat=[...g.w];openSheet('event')}:()=>{state.occ=g.occ;state.item=g.item;openSheet('gift');bowRe()};
+ box.appendChild(b);rev.observe(b)})}
 
 /* ---- calendar ---- */
 const cal=$('#cal');HOL.slice(0,7).forEach((h,i)=>{const n=diff(h.dt),dl=plus(h.dt,-ORDER_BEFORE),late=diff(dl)<0;
@@ -648,7 +689,7 @@ document.addEventListener('pointerdown',e=>{const t=e.target.closest('.chip,.cta
 let tt;function toast(m){const t=$('#toast');t.textContent=m;t.classList.add('on');clearTimeout(tt);tt=setTimeout(()=>t.classList.remove('on'),2600)}
 
 $('#yr').textContent=today.getFullYear();
-heroDefault();drawGal();
+heroDefault();tiles($('#gGift'),GIFT);tiles($('#gEvent'),EVENT,1);
 })();
 </script>
 </body>
